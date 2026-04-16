@@ -1,0 +1,32 @@
+1)Referir al menos una clase nueva, diferente a las referidas en la librería "mi-librería.jar¨ o en librerías por defecto, que haya de Java incluido en su proyecto y explique de manera general sus nuevos atributos y/o métodos(referir fuente de información).
+RTA: 
+
+Elemento Nuevo                      Nombre                           Descripción                                   Fuente
+Clase                           ListaProductos             Es la que controla todos los                      Fruver.Java           
+                                                           productos del Fruver y se hereda                 Lineas: 1 -85
+                                                           de ListaEnlazada
+__________________________________________________________________________________________________________________________________
+
+Método                           Insertar                  Se utiliza para encolar el producto                Fruver.Java
+                                                                     (agregarlos)                             Lineas: 8-11
+____________________________________________________________________________________________________________________________________
+
+Método                           Mostrar                   Se utiliza para mostrar todos los                   Fruver.Java                   
+                                                         productos por nombre, cantidad y precio               Lineas: 13-27 
+______________________________________________________________________________________________________________________________________
+
+Método                            Buscar                   Se utiliza para buscar el producto                   Fruver.Java
+                                                         que desea el cliente por su nombre y este             Lineas: 30-47
+                                                              le indicara cantidad y precio      
+_______________________________________________________________________________________________________________________________________
+
+Método                             Eliminar                 Se utiliza para eliminar un producto                 Fruver.Java
+                                                          de la lista enlazada, pues se vendió o                Lineas: 49-85
+                                                          se acabo la cantidad habida en el Fruver
+_______________________________________________________________________________________________________________________________________
+
+================================================================================================================================================================================
+
+2)Si incluyo algún método de búsqueda explique su objetivo, valor de retorno y parámetros (cada uno de ellos) Refiera las fuentes (donde se define y donde se llama).
+
+RTA: En ListaProducto se agrego el método buscar, este tiene la función de buscar el elemento que quiere el cliente por el nombre, este le dirá la cantidad y precio de este, devolviéndose a las opciones iniciales. Pero si el producto no existe o se acabo la cantidad existente en el Fruver este imprime que no se ha encontrado el producto y se devuelve a las opciones iniciales. Esta en el archivo Fruver.Java en la clase ListaProductos que es heredada de ListaEnlazada desde la linea 30 a la 47.  
