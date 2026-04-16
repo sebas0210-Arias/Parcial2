@@ -25,8 +25,8 @@ Método                             Eliminar                 Se utiliza para eli
                                                           se acabo la cantidad habida en el Fruver
 _______________________________________________________________________________________________________________________________________
 
-================================================================================================================================================================================
+==============================================================================================================================================================================================================================================
 
 2)Si incluyo algún método de búsqueda explique su objetivo, valor de retorno y parámetros (cada uno de ellos) Refiera las fuentes (donde se define y donde se llama).
 
-RTA: En ListaProducto se agrego el método buscar, este tiene la función de buscar el elemento que quiere el cliente por el nombre, este le dirá la cantidad y precio de este, devolviéndose a las opciones iniciales. Pero si el producto no existe o se acabo la cantidad existente en el Fruver este imprime que no se ha encontrado el producto y se devuelve a las opciones iniciales. Esta en el archivo Fruver.Java en la clase ListaProductos que es heredada de ListaEnlazada desde la linea 30 a la 47.  
+RTA: En ListaProducto se agrego el método buscar, este tiene la función de buscar el elemento que quiere el cliente ingresando el nombre del producto, este le dirá la cantidad y precio de este, y al final se devuelve a las opciones iniciales. Pero si el producto no existe o se acabo la cantidad existente en el Fruver este imprime que no se ha encontrado el producto y al final se devuelve a las opciones iniciales. Esta en el archivo Fruver.Java en la clase ListaProductos que es heredada de ListaEnlazada desde la linea 30 a la 47.  
