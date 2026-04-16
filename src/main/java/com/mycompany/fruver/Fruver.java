@@ -101,7 +101,7 @@ public class Fruver{
         }
      }while (opcion!=0);
         System.out.println("programa finalizado");
-                    
+     //salir del fruver
      
    
     
